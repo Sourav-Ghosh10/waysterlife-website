@@ -47,8 +47,9 @@
             <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
                 <ul class="nav-links">
                     <li><a href="#home" class="nav-link active" aria-current="page">Home</a></li>
-                    <li><a href="#brand-story" class="nav-link">About</a></li>
                     <li><a href="#bestsellers" class="nav-link">Products</a></li>
+                    <li><a href="#brand-story" class="nav-link">About</a></li>
+                    <li><a href="#franchise" class="nav-link">Franchise</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -89,8 +90,9 @@
             </div>
             <ul class="mobile-nav-links">
                 <li><a href="#home" class="mobile-nav-link active">Home</a></li>
-                <li><a href="#brand-story" class="mobile-nav-link">About</a></li>
                 <li><a href="#bestsellers" class="mobile-nav-link">Products</a></li>
+                <li><a href="#brand-story" class="mobile-nav-link">About</a></li>
+                <li><a href="#franchise" class="mobile-nav-link">Franchise</a></li>
                 <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
             </ul>
             <div class="mobile-drawer-footer">
@@ -101,73 +103,320 @@
 
     <main id="main-content">
         <!-- =====================================================
-             SECTION 2: LUXURY HERBAL WELLNESS HERO
+             SECTION 2: LUXURY HERBAL WELLNESS HERO SLIDER (4 SLIDES)
              ===================================================== -->
-        <section class="hero-section" aria-labelledby="hero-heading">
-            <div class="hero-bg-layer">
-                <img src="assets/img/hero-botanical-bg.webp" alt="" class="hero-bg-img" fetchpriority="high">
-                <div class="hero-bg-overlay"></div>
+        <section class="hero-slider" id="hero-slider" aria-roledescription="carousel"
+            aria-label="Featured Herbal Wellness Highlights">
+            <div class="hero-slides-track" id="hero-slides-track">
+                <!-- SLIDE 1 (Original Hero Banner) -->
+                <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+                    <div class="hero-bg-layer">
+                        <img src="assets/img/hero-botanical-bg.webp" alt="" class="hero-bg-img" fetchpriority="high">
+                        <div class="hero-bg-overlay"></div>
+                    </div>
+
+                    <img src="assets/img/botanical-leaves-decor.webp" alt="" class="hero-leaf-decor" aria-hidden="true">
+
+                    <div class="container hero-grid">
+                        <div class="hero-content reveal-up">
+                            <span class="eyebrow-label">
+                                <span class="eyebrow-dot" aria-hidden="true"></span>
+                                NATURAL LIFE &bull; PURE HERBAL CARE
+                            </span>
+
+                            <h1 class="hero-title">
+                                Nature&rsquo;s Goodness. <em>Your Healthier Tomorrow.</em>
+                            </h1>
+
+                            <p class="hero-description">
+                                Discover the power of nature through carefully selected herbal wellness products
+                                designed to
+                                support your everyday well-being.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="#bestsellers" class="btn btn-primary">
+                                    Explore Products
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg>
+                                </a>
+                                <a href="#brand-story" class="btn btn-outline">
+                                    Discover Our Story
+                                </a>
+                            </div>
+
+                            <div class="hero-pillars" aria-label="Brand assurances">
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>100% Botanical Ingredients</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Hygienically Formulated</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Holistic Daily Care</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual reveal-up delay-1">
+                            <div class="hero-visual-frame">
+                                <img src="assets/img/hero-herbal-arrangement.webp"
+                                    alt="Curated herbal wellness apothecary oils, botanical leaves, and natural remedies"
+                                    class="hero-arrangement-img" fetchpriority="high">
+                            </div>
+                            <div class="hero-floating-card">
+                                <span class="floating-card-kicker">Pure Ayurveda</span>
+                                <p class="floating-card-text">Thoughtfully sourced herbs for balanced daily living.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 (Botanical Skincare & Purity) -->
+                <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4"
+                    aria-hidden="true">
+                    <div class="hero-bg-layer">
+                        <img src="assets/img/hero-slide-2-bg.webp" alt="" class="hero-bg-img">
+                        <div class="hero-bg-overlay"></div>
+                    </div>
+
+                    <img src="assets/img/botanical-leaves-decor.webp" alt="" class="hero-leaf-decor" aria-hidden="true">
+
+                    <div class="container hero-grid">
+                        <div class="hero-content">
+                            <span class="eyebrow-label">
+                                <span class="eyebrow-dot" aria-hidden="true"></span>
+                                BOTANICAL SKINCARE &bull; GENTLE PURITY
+                            </span>
+
+                            <h2 class="hero-title">
+                                Pure Aloe &amp; Neem. <em>Radiant Skin Naturally.</em>
+                            </h2>
+
+                            <p class="hero-description">
+                                Soothe, hydrate, and gently purify your skin every day with refreshing Aloe Vera gel and
+                                botanical Neem cleansing care.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="product.html" class="btn btn-primary">
+                                    Shop Skin Care
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg>
+                                </a>
+                                <a href="#ingredients" class="btn btn-outline">
+                                    Explore Ingredients
+                                </a>
+                            </div>
+
+                            <div class="hero-pillars" aria-label="Skincare highlights">
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Cooling Aloe Extracts</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Purifying Neem Care</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Gentle Daily Hydration</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual">
+                            <div class="hero-visual-frame">
+                                <img src="assets/img/hero-slide-2-visual.webp"
+                                    alt="Fresh sliced aloe vera leaves, neem sprigs, and botanical skincare gel on warm stone"
+                                    class="hero-arrangement-img">
+                            </div>
+                            <div class="hero-floating-card">
+                                <span class="floating-card-kicker">Soothing Care</span>
+                                <p class="floating-card-text">Pure aloe and neem formulated for calm, balanced skin.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 (Ayurvedic Immunity & Vitality) -->
+                <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4"
+                    aria-hidden="true">
+                    <div class="hero-bg-layer">
+                        <img src="assets/img/hero-slide-3-bg.webp" alt="" class="hero-bg-img">
+                        <div class="hero-bg-overlay"></div>
+                    </div>
+
+                    <img src="assets/img/botanical-leaves-decor.webp" alt="" class="hero-leaf-decor" aria-hidden="true">
+
+                    <div class="container hero-grid">
+                        <div class="hero-content">
+                            <span class="eyebrow-label">
+                                <span class="eyebrow-dot" aria-hidden="true"></span>
+                                AYURVEDIC VITALITY &bull; DAILY DEFENCE
+                            </span>
+
+                            <h2 class="hero-title">
+                                Ancient Roots. <em>Modern Daily Strength.</em>
+                            </h2>
+
+                            <p class="hero-description">
+                                Support everyday immunity, stamina, and inner balance with time-honoured Giloy,
+                                Ashwagandha,
+                                and herbal multivitamin blends.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="product.html" class="btn btn-primary">
+                                    View Immunity Range
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg>
+                                </a>
+                                <a href="#why-wayster" class="btn btn-outline">
+                                    Our Quality Promise
+                                </a>
+                            </div>
+
+                            <div class="hero-pillars" aria-label="Immunity highlights">
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Giloy &amp; Ashwagandha</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Plant Multivitamins</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Natural Stamina</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual">
+                            <div class="hero-visual-frame">
+                                <img src="assets/img/hero-slide-3-visual.webp"
+                                    alt="Turmeric roots, ashwagandha, herbal infusion cup, and tulsi leaves on stone"
+                                    class="hero-arrangement-img">
+                            </div>
+                            <div class="hero-floating-card">
+                                <span class="floating-card-kicker">Daily Balance</span>
+                                <p class="floating-card-text">Traditional botanicals crafted for resilient everyday
+                                    living.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4 (Hair & Mind Rituals) -->
+                <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4"
+                    aria-hidden="true">
+                    <div class="hero-bg-layer">
+                        <img src="assets/img/hero-slide-4-bg.webp" alt="" class="hero-bg-img">
+                        <div class="hero-bg-overlay"></div>
+                    </div>
+
+                    <img src="assets/img/botanical-leaves-decor.webp" alt="" class="hero-leaf-decor" aria-hidden="true">
+
+                    <div class="container hero-grid">
+                        <div class="hero-content">
+                            <span class="eyebrow-label">
+                                <span class="eyebrow-dot" aria-hidden="true"></span>
+                                HOLISTIC RITUALS &bull; HAIR &amp; MIND CARE
+                            </span>
+
+                            <h2 class="hero-title">
+                                Mindful Care. <em>Rooted in Nature.</em>
+                            </h2>
+
+                            <p class="hero-description">
+                                Nourish your scalp with Amla and herbal oils while supporting calm focus and clarity
+                                with pure
+                                Brahmi botanical capsules.
+                            </p>
+
+                            <div class="hero-cta-group">
+                                <a href="product.html" class="btn btn-primary">
+                                    Browse All Products
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg>
+                                </a>
+                                <a href="#franchise" class="btn btn-outline">
+                                    Our Franchise Network
+                                </a>
+                            </div>
+
+                            <div class="hero-pillars" aria-label="Ritual highlights">
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Amla &amp; Herbal Oils</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Pure Brahmi Support</span>
+                                </div>
+                                <div class="hero-pillar">
+                                    <span class="pillar-mark" aria-hidden="true"></span>
+                                    <span>Calming Daily Habits</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hero-visual">
+                            <div class="hero-visual-frame">
+                                <img src="assets/img/hero-slide-4-visual.webp"
+                                    alt="Fresh green amla gooseberries, rosemary sprigs, gotu kola leaves, and amber oil bottle"
+                                    class="hero-arrangement-img">
+                            </div>
+                            <div class="hero-floating-card">
+                                <span class="floating-card-kicker">Herbal Ritual</span>
+                                <p class="floating-card-text">Amla, rosemary, and brahmi blended for daily nourishment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <img src="assets/img/botanical-leaves-decor.webp" alt="" class="hero-leaf-decor" aria-hidden="true">
+            <!-- Hero Slider Navigation Controls -->
+            <button type="button" class="hero-slider-arrow hero-arrow-prev" id="hero-prev"
+                aria-label="Previous hero slide">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <button type="button" class="hero-slider-arrow hero-arrow-next" id="hero-next" aria-label="Next hero slide">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
 
-            <div class="container hero-grid">
-                <div class="hero-content reveal-up">
-                    <span class="eyebrow-label">
-                        <span class="eyebrow-dot" aria-hidden="true"></span>
-                        NATURAL LIFE &bull; PURE HERBAL CARE
-                    </span>
-
-                    <h1 id="hero-heading" class="hero-title">
-                        Nature&rsquo;s Goodness. <em>Your Healthier Tomorrow.</em>
-                    </h1>
-
-                    <p class="hero-description">
-                        Discover the power of nature through carefully selected herbal wellness products designed to
-                        support your everyday well-being.
-                    </p>
-
-                    <div class="hero-cta-group">
-                        <a href="#bestsellers" class="btn btn-primary">
-                            Explore Products
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                                <polyline points="12 5 19 12 12 19" />
-                            </svg>
-                        </a>
-                        <a href="#brand-story" class="btn btn-outline">
-                            Discover Our Story
-                        </a>
-                    </div>
-
-                    <div class="hero-pillars" aria-label="Brand assurances">
-                        <div class="hero-pillar">
-                            <span class="pillar-mark" aria-hidden="true"></span>
-                            <span>100% Botanical Ingredients</span>
-                        </div>
-                        <div class="hero-pillar">
-                            <span class="pillar-mark" aria-hidden="true"></span>
-                            <span>Hygienically Formulated</span>
-                        </div>
-                        <div class="hero-pillar">
-                            <span class="pillar-mark" aria-hidden="true"></span>
-                            <span>Holistic Daily Care</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="hero-visual reveal-up delay-1">
-                    <div class="hero-visual-frame">
-                        <img src="assets/img/hero-herbal-arrangement.webp"
-                            alt="Curated herbal wellness apothecary oils, botanical leaves, and natural remedies"
-                            class="hero-arrangement-img" fetchpriority="high">
-                    </div>
-                    <div class="hero-floating-card">
-                        <span class="floating-card-kicker">Pure Ayurveda</span>
-                        <p class="floating-card-text">Thoughtfully sourced herbs for balanced daily living.</p>
-                    </div>
-                </div>
+            <div class="hero-slider-dots" id="hero-dots" aria-label="Hero slide pagination">
+                <button type="button" class="hero-dot is-active" data-slide="0" aria-label="Go to slide 1"></button>
+                <button type="button" class="hero-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                <button type="button" class="hero-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                <button type="button" class="hero-dot" data-slide="3" aria-label="Go to slide 4"></button>
             </div>
         </section>
 
@@ -185,53 +434,53 @@
                 </div>
 
                 <div class="categories-grid">
-                    <a href="#bestsellers" class="category-card reveal-up">
+                    <a href="product.html?category=Topical%20Patches" class="category-card reveal-up">
                         <div class="category-media">
-                            <img src="assets/img/category-brain-health.webp" alt="Natural botanicals for Brain Health"
+                            <img src="assets/img/category-brain-health.webp" alt="Botanical formulations for Topical Patches"
                                 loading="lazy">
                         </div>
                         <div class="category-body">
-                            <h3 class="category-name">Brain Health</h3>
+                            <h3 class="category-name">Topical Patches</h3>
                         </div>
                     </a>
 
-                    <a href="#bestsellers" class="category-card reveal-up delay-1">
+                    <a href="product.html?category=Digestive%20Care" class="category-card reveal-up delay-1">
                         <div class="category-media">
-                            <img src="assets/img/category-hair-care.webp" alt="Herbal oils and botanicals for Hair Care"
+                            <img src="assets/img/category-hair-care.webp" alt="Herbal formulations for Digestive Care"
                                 loading="lazy">
                         </div>
                         <div class="category-body">
-                            <h3 class="category-name">Hair Care</h3>
+                            <h3 class="category-name">Digestive Care</h3>
                         </div>
                     </a>
 
-                    <a href="#bestsellers" class="category-card reveal-up delay-2">
+                    <a href="product.html?category=Herbal%20Vitamin" class="category-card reveal-up delay-2">
                         <div class="category-media">
                             <img src="assets/img/category-herbal-vitamin.webp"
-                                alt="Plant-based nutrients for Herbal Vitamin" loading="lazy">
+                                alt="Vitamin support for Herbal Vitamin" loading="lazy">
                         </div>
                         <div class="category-body">
                             <h3 class="category-name">Herbal Vitamin</h3>
                         </div>
                     </a>
 
-                    <a href="#bestsellers" class="category-card reveal-up delay-3">
+                    <a href="product.html?category=Men%27s%20Health" class="category-card reveal-up delay-3">
                         <div class="category-media">
                             <img src="assets/img/category-mens-health.webp"
-                                alt="Traditional herbal vitality for Men's Health" loading="lazy">
+                                alt="Natural wellness care for Men's Health" loading="lazy">
                         </div>
                         <div class="category-body">
                             <h3 class="category-name">Men&rsquo;s Health</h3>
                         </div>
                     </a>
 
-                    <a href="#bestsellers" class="category-card reveal-up delay-4">
+                    <a href="product.html?category=Women%27s%20Health" class="category-card reveal-up delay-4">
                         <div class="category-media">
-                            <img src="assets/img/category-skin-care.webp" alt="Pure aloe and neem for Skin Care"
+                            <img src="assets/img/category-skin-care.webp" alt="Botanical wellness for Women's Health"
                                 loading="lazy">
                         </div>
                         <div class="category-body">
-                            <h3 class="category-name">Skin Care</h3>
+                            <h3 class="category-name">Women&rsquo;s Health</h3>
                         </div>
                     </a>
                 </div>
@@ -251,197 +500,287 @@
                             Discover our carefully selected herbal wellness essentials.
                         </p>
                     </div>
-                    <a href="#categories" class="text-action-link">
-                        View All Products
+                </div>
+
+                <div class="products-grid" id="home-products-grid">
+                    <!-- Product 1: Multi Vitamin Topical Patch -->
+                    <article class="product-card reveal-up" data-slug="multi-vitamin-topical-patch"
+                        data-name="Multi Vitamin Topical Patch" data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/multi-vitamin-topical-patch.jpg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/multi-vitamin-topical-patch.jpg"
+                                alt="Multi Vitamin Topical Patch" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Multi Vitamin Topical Patch</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=multi-vitamin-topical-patch"
+                                    class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 2: Piles Comfort -->
+                    <article class="product-card reveal-up delay-1" data-slug="piles-comfort"
+                        data-name="Piles Comfort" data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/piles-comfort.jpg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/piles-comfort.jpg" alt="Piles Comfort" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Piles Comfort</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=piles-comfort" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 3: Pure Relief 4 in 1 -->
+                    <article class="product-card reveal-up delay-2" data-slug="pure-relief-4-in-1"
+                        data-name="Pure Relief 4 in 1" data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/pure-relief-4-in-1.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/pure-relief-4-in-1.jpeg" alt="Pure Relief 4 in 1"
+                                loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Pure Relief 4 in 1</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=pure-relief-4-in-1" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 4: Kidney Patch -->
+                    <article class="product-card reveal-up" data-slug="kidney-patch" data-name="Kidney Patch"
+                        data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/kidney-patch.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/kidney-patch.jpeg" alt="Kidney Patch" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Kidney Patch</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=kidney-patch" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 5: Prime Vibe -->
+                    <article class="product-card reveal-up delay-1" data-slug="prime-vibe" data-name="Prime Vibe"
+                        data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/prime-vibe.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/prime-vibe.jpeg" alt="Prime Vibe" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Prime Vibe</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=prime-vibe" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 6: Detox Foot Patch -->
+                    <article class="product-card reveal-up delay-2" data-slug="detox-foot-patch"
+                        data-name="Detox Foot Patch" data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/detox-foot-patch.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/detox-foot-patch.jpeg" alt="Detox Foot Patch"
+                                loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Detox Foot Patch</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=detox-foot-patch" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 7: Femina Vibe -->
+                    <article class="product-card reveal-up" data-slug="femina-vibe" data-name="Femina Vibe"
+                        data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/femina-vibe.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/femina-vibe.jpeg" alt="Femina Vibe" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Femina Vibe</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=femina-vibe" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 8: Feminine Bloom -->
+                    <article class="product-card reveal-up delay-1" data-slug="feminine-bloom"
+                        data-name="Feminine Bloom" data-price="Price on request" data-rating="4.5/5"
+                        data-img="assets/images/products/feminine-bloom.jpeg">
+                        <a href="#bestsellers" class="product-media product-detail-trigger">
+                            <img src="assets/images/products/feminine-bloom.jpeg" alt="Feminine Bloom" loading="lazy">
+                        </a>
+                        <div class="product-info">
+                            <div class="product-meta">
+                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                                        aria-hidden="true">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                    <span>4.5/5</span>
+                                </span>
+                                <span class="product-price">Price on request</span>
+                            </div>
+                            <h3 class="product-title">
+                                <a href="#bestsellers" class="product-detail-trigger">Feminine Bloom</a>
+                            </h3>
+                            <div class="product-actions">
+                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
+                                    View Details
+                                </button>
+                                <a href="purchase.html?product=feminine-bloom" class="btn btn-primary btn-sm">
+                                    Purchase
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="products-view-more reveal-up">
+                    <a href="product.html" class="btn btn-primary">
+                        View More
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <line x1="5" y1="12" x2="19" y2="12" />
                             <polyline points="12 5 19 12 12 19" />
                         </svg>
                     </a>
-                </div>
-
-                <div class="products-grid">
-                    <!-- Product 1: Giloy Immunity Booster -->
-                    <article class="product-card reveal-up" data-name="Giloy Immunity Booster" data-price="&#8377;2"
-                        data-rating="4.5/5" data-img="assets/img/product-giloy-immunity-booster.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-giloy-immunity-booster.webp" alt="Giloy Immunity Booster"
-                                loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;2</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Giloy Immunity Booster</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Product 2: Aloe Vera Skin Gel -->
-                    <article class="product-card reveal-up delay-1" data-name="Aloe Vera Skin Gel"
-                        data-price="&#8377;299" data-rating="4.5/5"
-                        data-img="assets/img/product-aloe-vera-skin-gel.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-aloe-vera-skin-gel.webp" alt="Aloe Vera Skin Gel"
-                                loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;299</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Aloe Vera Skin Gel</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Product 3: Neem Face Wash -->
-                    <article class="product-card reveal-up delay-2" data-name="Neem Face Wash" data-price="&#8377;249"
-                        data-rating="4.5/5" data-img="assets/img/product-neem-face-wash.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-neem-face-wash.webp" alt="Neem Face Wash" loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;249</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Neem Face Wash</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Product 4: Herbal Energy Powder -->
-                    <article class="product-card reveal-up" data-name="Herbal Energy Powder" data-price="&#8377;549"
-                        data-rating="4.5/5" data-img="assets/img/product-herbal-energy-powder.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-herbal-energy-powder.webp" alt="Herbal Energy Powder"
-                                loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;549</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Herbal Energy Powder</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Product 5: Multivitamin Herbal Capsules -->
-                    <article class="product-card reveal-up delay-1" data-name="Multivitamin Herbal Capsules"
-                        data-price="&#8377;300" data-rating="4.5/5"
-                        data-img="assets/img/product-multivitamin-herbal-capsules.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-multivitamin-herbal-capsules.webp"
-                                alt="Multivitamin Herbal Capsules" loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;300</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Multivitamin Herbal Capsules</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Product 6: Amla Hair Shampoo -->
-                    <article class="product-card reveal-up delay-2" data-name="Amla Hair Shampoo"
-                        data-price="&#8377;399" data-rating="4.5/5"
-                        data-img="assets/img/product-amla-hair-shampoo.webp">
-                        <a href="#bestsellers" class="product-media product-detail-trigger">
-                            <img src="assets/img/product-amla-hair-shampoo.webp" alt="Amla Hair Shampoo" loading="lazy">
-                        </a>
-                        <div class="product-info">
-                            <div class="product-meta">
-                                <span class="product-rating" aria-label="Rated 4.5 out of 5">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
-                                        aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                    <span>4.5/5</span>
-                                </span>
-                                <span class="product-price">&#8377;399</span>
-                            </div>
-                            <h3 class="product-title">
-                                <a href="#bestsellers" class="product-detail-trigger">Amla Hair Shampoo</a>
-                            </h3>
-                            <div class="product-actions">
-                                <button type="button" class="btn btn-outline btn-sm product-detail-trigger">
-                                    View Details
-                                </button>
-                            </div>
-                        </div>
-                    </article>
                 </div>
             </div>
         </section>
@@ -674,6 +1013,28 @@
         </section>
 
         <!-- =====================================================
+             SECTION 8B: FRANCHISE DIRECTORY (CITY TABS)
+             ===================================================== -->
+        <section class="franchise-section section-padding" id="franchise" aria-labelledby="franchise-heading">
+            <div class="container">
+                <div class="section-header centered reveal-up">
+                    <span class="section-kicker">Franchise</span>
+                    <h2 id="franchise-heading" class="section-title">Grow With Us, Bring Wellness Closer.</h2>
+                    <p class="section-subtitle">
+                        Discover our growing Wayster Life wellness network, connecting communities with pure herbal
+                        care and natural daily essentials.
+                    </p>
+                </div>
+
+                <div class="franchise-tabs" id="franchise-tabs" role="tablist" aria-label="Filter franchise locations by city"></div>
+
+                <div class="franchise-grid" id="franchise-grid" role="tabpanel"></div>
+
+                <p class="franchise-empty" id="franchise-empty" hidden>New franchise locations coming soon.</p>
+            </div>
+        </section>
+
+        <!-- =====================================================
              SECTION 9: NEWSLETTER SUBSCRIPTION
              ===================================================== -->
         <section class="newsletter-section section-padding" id="newsletter" aria-labelledby="newsletter-heading">
@@ -810,7 +1171,7 @@
             </button>
             <div class="product-modal-grid">
                 <div class="product-modal-media">
-                    <img id="modal-product-img" src="assets/img/product-giloy-immunity-booster.webp" alt="">
+                    <img id="modal-product-img" src="assets/images/products/multi-vitamin-topical-patch.jpg" alt="">
                 </div>
                 <div class="product-modal-body">
                     <span class="section-kicker">Wayster Life</span>
@@ -825,13 +1186,18 @@
                             <span id="modal-product-rating"></span>
                         </span>
                     </div>
-                    <p class="product-modal-desc">Crafted with pure botanical ingredients to support your everyday
+                    <p class="product-modal-desc" id="modal-product-desc">Crafted with pure botanical ingredients to
+                        support your everyday
                         herbal wellness routine.</p>
+                    <div class="product-modal-actions">
+                        <a href="purchase.html" id="modal-purchase-btn" class="btn btn-primary btn-full">Purchase</a>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
+    <script src="assets/js/data.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
 

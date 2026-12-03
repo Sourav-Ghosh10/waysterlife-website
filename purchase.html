@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Registration — Wayster Life</title>
+    <meta name="description" content="Complete your Wayster Life product purchase and account registration.">
+    <meta name="author" content="Wayster Life">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/img/wayster-logo.webp">
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="purchase-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =====================================================
+         HEADER (Existing Website Navigation)
+         ===================================================== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="index.html#home" class="brand-logo" aria-label="Wayster Life Home">
+                <img src="assets/img/wayster-logo.webp" alt="Wayster Life — Live Healthier, Live Better" width="220"
+                    height="106">
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="product.html" class="nav-link active" aria-current="page">Products</a></li>
+                    <li><a href="index.html#brand-story" class="nav-link">About</a></li>
+                    <li><a href="index.html#franchise" class="nav-link">Franchise</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="index.html#newsletter" class="btn btn-outline btn-sm header-login-btn" aria-label="Login">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                    Login
+                </a>
+
+                <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="mobile-drawer">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+        <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+            <div class="mobile-drawer-header">
+                <a href="index.html#home" class="brand-logo brand-logo-mobile">
+                    <img src="assets/img/wayster-logo.webp" alt="Wayster Life" width="160" height="77">
+                </a>
+                <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html#home" class="mobile-nav-link">Home</a></li>
+                <li><a href="product.html" class="mobile-nav-link active">Products</a></li>
+                <li><a href="index.html#brand-story" class="mobile-nav-link">About</a></li>
+                <li><a href="index.html#franchise" class="mobile-nav-link">Franchise</a></li>
+                <li><a href="index.html#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+            <div class="mobile-drawer-footer">
+                <a href="index.html#newsletter" class="btn btn-primary btn-full">Login</a>
+            </div>
+        </aside>
+    </header>
+
+    <main id="main-content">
+        <!-- =====================================================
+             FULL-WIDTH PURCHASE BANNER
+             ===================================================== -->
+        <section class="purchase-banner" aria-labelledby="purchase-banner-heading">
+            <div class="purchase-banner-bg" aria-hidden="true">
+                <img src="assets/img/hero-botanical-bg.webp" alt="">
+                <div class="purchase-banner-overlay"></div>
+            </div>
+            <div class="container purchase-banner-inner">
+                <span class="eyebrow-label">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    WAYSTER LIFE &bull; HERBAL WELLNESS
+                </span>
+                <h1 id="purchase-banner-heading" class="purchase-banner-title">Complete Your Registration</h1>
+                <p class="purchase-banner-subtitle">
+                    Review your selected botanical product and complete your account registration below.
+                </p>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             TWO-COLUMN PURCHASE LAYOUT (LEFT PRODUCT | RIGHT FORM)
+             ===================================================== -->
+        <section class="purchase-workspace section-padding" aria-label="Selected product and account registration">
+            <div class="container purchase-layout">
+                <!-- LEFT COLUMN: DYNAMIC SELECTED PRODUCT SHOWCASE -->
+                <aside class="purchase-product-column" aria-label="Selected Product Information">
+                    <div class="purchase-showcase-card" id="purchase-product-card" hidden>
+                        <div class="purchase-showcase-media">
+                            <img id="purchase-product-img" src="" alt="">
+                        </div>
+
+                        <div class="purchase-showcase-body">
+                            <span class="purchase-showcase-kicker" id="purchase-product-category"></span>
+                            <h2 class="purchase-showcase-name" id="purchase-product-name"></h2>
+                            <p class="purchase-showcase-desc" id="purchase-product-desc"></p>
+
+                            <div class="purchase-showcase-price-wrap">
+                                <div>
+                                    <span class="purchase-showcase-price-label">Price</span>
+                                    <strong class="purchase-showcase-price" id="purchase-product-price"></strong>
+                                </div>
+                                <a href="product.html" class="purchase-change-link">Change Product</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="purchase-showcase-empty" id="purchase-product-empty" hidden>
+                        <span class="section-kicker">Product Selection</span>
+                        <h2 class="purchase-showcase-name">No Product Selected</h2>
+                        <p class="purchase-showcase-desc">
+                            Please select a herbal wellness product from our Products page before completing your registration.
+                        </p>
+                        <a href="product.html" class="btn btn-primary btn-sm">Browse Products</a>
+                    </div>
+                </aside>
+
+                <!-- RIGHT COLUMN: REGISTRATION FORM (NO PRODUCT DETAILS SECTION INSIDE) -->
+                <div class="purchase-form-column">
+                    <section class="purchase-card" aria-labelledby="register-heading">
+                        <h2 id="register-heading" class="purchase-card-title">Register a New Account</h2>
+
+                        <form id="register-form" class="purchase-form" novalidate>
+                            <!-- 1. REFERRAL DETAILS -->
+                            <div class="purchase-section purchase-section-green-1">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Referral Details</h3>
+                                    <span class="purchase-section-hint">Enter <strong>Ref. ID</strong> to verify your referrer</span>
+                                </div>
+
+                                <div class="purchase-field">
+                                    <label for="reg-ref-id">Ref. ID <span class="req">*</span></label>
+                                    <input type="text" id="reg-ref-id" name="refId" placeholder="ENTER REF. ID (E.G. WL375842)" required>
+                                </div>
+                            </div>
+
+                            <!-- 2. PERSONAL & CONTACT DETAILS -->
+                            <div class="purchase-section purchase-section-green-2">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Personal &amp; Contact Details</h3>
+                                </div>
+
+                                <div class="purchase-fields-grid purchase-grid-3">
+                                    <div class="purchase-field">
+                                        <label for="reg-name">Name <span class="req">*</span></label>
+                                        <input type="text" id="reg-name" name="fullName" placeholder="Enter full name" required autocomplete="name">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-phone">Phone No. <span class="req">*</span></label>
+                                        <input type="tel" id="reg-phone" name="phone" placeholder="Enter phone number" required autocomplete="tel">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-email">Email <span class="req">*</span></label>
+                                        <input type="email" id="reg-email" name="email" placeholder="Enter email address" required autocomplete="email">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. AADHAAR & PAN DETAILS -->
+                            <div class="purchase-section purchase-section-green-3">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Aadhaar &amp; PAN Details</h3>
+                                </div>
+
+                                <div class="purchase-fields-grid purchase-grid-2">
+                                    <div class="purchase-field">
+                                        <label for="reg-aadhaar">Aadhaar No. <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-aadhaar" name="aadhaarNo" inputmode="numeric" maxlength="12" placeholder="Enter 12-digit Aadhaar No.">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-pan">PAN No. <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-pan" name="panNo" maxlength="10" placeholder="E.G. ABCDE1234F">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 4. NOMINEE & RELATION DETAILS -->
+                            <div class="purchase-section purchase-section-green-1">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Nominee &amp; Relation Details</h3>
+                                </div>
+
+                                <div class="purchase-fields-grid purchase-grid-2">
+                                    <div class="purchase-field">
+                                        <label for="reg-nominee">Nominee <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-nominee" name="nominee" placeholder="Enter nominee name">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-relation">Relation <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-relation" name="relation" placeholder="E.G. Spouse / Father / Mother">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 5. BANK DETAILS -->
+                            <div class="purchase-section purchase-section-green-2">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Bank Details</h3>
+                                </div>
+
+                                <div class="purchase-fields-grid purchase-grid-3">
+                                    <div class="purchase-field">
+                                        <label for="reg-bank-ac">Bank A/C No. <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-bank-ac" name="bankAccount" inputmode="numeric" placeholder="Enter account number">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-ifsc">IFSC Code <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-ifsc" name="ifscCode" maxlength="11" placeholder="E.G. SBIN0001234">
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-bank-name">Bank Name <span class="opt">(Optional)</span></label>
+                                        <input type="text" id="reg-bank-name" name="bankName" placeholder="Enter bank name">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 6. PASSWORD DETAILS -->
+                            <div class="purchase-section purchase-section-green-3">
+                                <div class="purchase-section-head">
+                                    <h3 class="purchase-section-title">Password Details</h3>
+                                </div>
+
+                                <div class="purchase-fields-grid purchase-grid-2">
+                                    <div class="purchase-field">
+                                        <label for="reg-password">New Password <span class="req">*</span></label>
+                                        <div class="password-input-wrap">
+                                            <input type="password" id="reg-password" name="password" placeholder="Enter new password" required autocomplete="new-password">
+                                            <button type="button" class="password-toggle-btn" data-target="reg-password" aria-label="Show password" aria-pressed="false">
+                                                <svg class="icon-eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" />
+                                                    <line x1="1" y1="1" x2="23" y2="23" />
+                                                </svg>
+                                                <svg class="icon-eye" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                                    <circle cx="12" cy="12" r="3" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="purchase-field">
+                                        <label for="reg-confirm-password">Retype New Password <span class="req">*</span></label>
+                                        <div class="password-input-wrap">
+                                            <input type="password" id="reg-confirm-password" name="confirmPassword" placeholder="Retype new password" required autocomplete="new-password">
+                                            <button type="button" class="password-toggle-btn" data-target="reg-confirm-password" aria-label="Show password" aria-pressed="false">
+                                                <svg class="icon-eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" />
+                                                    <line x1="1" y1="1" x2="23" y2="23" />
+                                                </svg>
+                                                <svg class="icon-eye" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                                    <circle cx="12" cy="12" r="3" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Validation / Status Feedback -->
+                            <div id="purchase-status" class="purchase-status" role="status" aria-live="polite" hidden></div>
+
+                            <!-- Bottom Area: Register Button & Sign In Link -->
+                            <button type="submit" class="purchase-submit-btn">Register</button>
+                        </form>
+
+                        <div class="purchase-card-footer">
+                            <span>Already have an account?</span>
+                            <a href="index.html#newsletter">Sign In</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         FOOTER (Existing Website Footer)
+         ===================================================== -->
+    <footer class="site-footer" id="contact" aria-label="Footer">
+        <img src="assets/img/footer-botanical-decor.webp" alt="" class="footer-decor" aria-hidden="true" loading="lazy">
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html#home" class="footer-logo-plaque" aria-label="Wayster Life Home">
+                        <img src="assets/img/wayster-logo.webp" alt="Wayster Life — Live Healthier, Live Better"
+                            width="190" height="92" loading="lazy">
+                    </a>
+                    <p class="footer-brand-desc">
+                        Pure botanical care and natural herbal wellness essentials crafted to support a healthier, more
+                        balanced everyday life.
+                    </p>
+                    <div class="footer-socials" aria-label="Social Media">
+                        <a href="index.html#contact" class="social-link" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="index.html#contact" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#brand-story">About Us</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="index.html#contact">Contact Us</a></li>
+                        <li><a href="index.html#newsletter">Get in Touch</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>&bull; Nimdighi, Jadurberia, Uluberia</span>
+                            <span>&bull; Howrah - 711316</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <a href="tel:+12085550112">(208) 555-0112</a>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <a href="mailto:waysterenterprises@gmail.com">waysterenterprises@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; Wayster Life 2026. All Right Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
